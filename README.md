@@ -1,6 +1,6 @@
 # Tapan Garasangi · Developer profile
 
-[View the live portfolio](https://tapan48.github.io/avefold-profile-card/)
+[View the live portfolio](https://tapan48.github.io/avefold-profile-card/) · [Read the complete source](https://github.com/Tapan48/avefold-profile-card/blob/main/index.html)
 
 I built this responsive profile card for the AveFold Software Engineer assignment. It brings my Python, Django and React work, education and career timeline together in one self-contained HTML file.
 
@@ -22,7 +22,7 @@ python3 -m http.server 8000
 
 ## Implementation
 
-All markup, styles and JavaScript live in `index.html`. The portrait is embedded as a PNG data URI, which accounts for most of the 2.4 MB file. The Python and Django badges use inline SVGs from [Simple Icons](https://simpleicons.org/). The career details come from [my full portfolio](https://portfolio-website-qsyq.vercel.app/).
+All markup, styles and JavaScript live in `index.html`. A 512 × 512 WebP portrait is embedded directly in the page, keeping the complete file under 75 KB and readable on GitHub. The Python and Django badges use inline SVGs from [Simple Icons](https://simpleicons.org/). The career details come from [my full portfolio](https://portfolio-website-qsyq.vercel.app/).
 
 CSS custom properties define both palettes. Flexbox and Grid adapt the layout at 760px and 480px. The timeline animates between zero and its natural height so resizing or reversing an animation does not require measuring content in JavaScript.
 
