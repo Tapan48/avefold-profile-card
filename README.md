@@ -17,7 +17,7 @@ python3 -m http.server 8000
 ## Explore the card
 
 - Toggle the theme to change the palette, portrait frame and caption. The page follows the system setting until you make a choice. It saves that choice in localStorage when available and synchronizes it across tabs.
-- Choose **Explore My Journey** to see my degree at IIIT Dharwad, work at DiligenceAI and PointCross Life Sciences, and links to the [ticketing API](https://github.com/Tapan48/event_ticket_booking_api) and [stock screener](https://github.com/Tapan48/Stock_Screener).
+- Choose **Explore My Journey** to see my degree at IIIT Dharwad, work at DiligenceAI and PointCross Life Sciences, and links to [RAG Document Q&A](https://github.com/Tapan48/rag-document-qa) and [AI Resume Parser & Job Matcher](https://github.com/Tapan48/AI-resume-parser).
 - Use Tab to move between controls and Enter or Space to activate buttons. Press Escape inside the timeline to close it and return focus to the button.
 
 ## Implementation
