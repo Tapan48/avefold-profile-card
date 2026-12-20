@@ -1,0 +1,9 @@
+# Keep local planning notes out of source control and GitHub Pages.
+prmpt.md
+prompt.md
+
+# Local settings and credentials
+.DS_Store
+.env
+.env.*
+.vercel/
